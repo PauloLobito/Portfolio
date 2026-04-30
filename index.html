@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css?v=mobile-fix-2">
+    <link rel="stylesheet" href="media.css?v=mobile-fix-2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <main class="hero">
+        <div class="profile-frame" data-aos="zoom-in">
+            <img src="ChatGPT Image 27_04_2026, 21_21_00.png" alt="Foto de perfil" class="profile-image"
+                id="scrollTrigger">
+        </div>
+        <h1 class="hero-name" data-aos="fade-up" data-aos-delay="200">Paulo Lobito</h1>
+        <div class="hero-social-links" data-aos="fade-up" data-aos-delay="320">
+            <a class="hero-social-link" href="https://github.com/PauloLobito" target="_blank" rel="noopener noreferrer"
+                aria-label="Ver perfil no GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+            </a>
+            <a class="hero-social-link" href="https://www.linkedin.com/in/paulo-lobito-9685031b3/?skipRedirect=true"
+                target="_blank" rel="noopener noreferrer" aria-label="Ver perfil no LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+            </a>
+            <a class="hero-social-link" href="https://wa.me/351000000000" target="_blank" rel="noopener noreferrer"
+                aria-label="Falar no WhatsApp">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                <span>WhatsApp</span>
+            </a>
+            <a class="hero-social-link" id="emailContactTrigger" href="mailto:pauloaml140198@gmail.com"
+                aria-label="Enviar email">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <span>Email</span>
+            </a>
+        </div>
+    </main>
+
+    <div class="contact-modal" id="contactModal" aria-hidden="true">
+        <div class="contact-modal__overlay" id="contactModalOverlay"></div>
+        <section class="contact-modal__card" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+            <button class="contact-modal__close" id="contactModalClose" type="button" aria-label="Fechar formulario">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <h2 id="contactModalTitle">Contacto para Servicos e Contratacoes</h2>
+            <p class="contact-modal__subtitle">Preenche os dados abaixo para iniciar uma conversa profissional.</p>
+            <form class="contact-form" id="contactForm" action="https://formsubmit.co/pauloaml140198@gmail.com"
+                method="POST">
+                <input type="hidden" name="_subject" value="Novo contacto pelo portfolio">
+                <input type="hidden" name="_template" value="table">
+                <div class="contact-form__row">
+                    <label for="contactName">Nome</label>
+                    <input id="contactName" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div class="contact-form__row">
+                    <label for="contactEmail">Email</label>
+                    <input id="contactEmail" name="email" type="email" autocomplete="email" required>
+                </div>
+                <div class="contact-form__row">
+                    <label for="contactTopic">Assunto</label>
+                    <select id="contactTopic" name="topic" required>
+                        <option value="">Seleciona uma opcao</option>
+                        <option value="Servico">Pedido de servico</option>
+                        <option value="Contratacao">Possivel contratacao</option>
+                        <option value="Parceria">Parceria</option>
+                    </select>
+                </div>
+                <div class="contact-form__row">
+                    <label for="contactMessage">Mensagem</label>
+                    <textarea id="contactMessage" name="message" rows="4" required
+                        placeholder="Descreve o teu projeto, necessidades e prazos."></textarea>
+                </div>
+                <div class="contact-form__actions">
+                    <button class="contact-form__submit" type="submit">Enviar contacto</button>
+                </div>
+                <p class="contact-form__hint">O formulario envia diretamente para o email do Programador.</p>
+            </form>
+        </section>
+    </div>
+
+    <section id="about-me" class="about-me">
+        <div class="about-me-card" data-aos="fade-up">
+            <p class="about-kicker">Full Stack Developer</p>
+            <h2 class="about-me-title">Hey! I am Paulo Lobito</h2>
+            <div class="about-language-switch" role="tablist" aria-label="Selecionar idioma do About Me">
+                <button class="about-language-btn is-active" id="langPtBtn" type="button" role="tab"
+                    aria-selected="true" aria-controls="aboutPanelPt">PT</button>
+                <button class="about-language-btn" id="langEnBtn" type="button" role="tab" aria-selected="false"
+                    aria-controls="aboutPanelEn">EN</button>
+            </div>
+
+            <button class="about-mobile-toggle" id="aboutMobileToggle" type="button" aria-expanded="false"
+                aria-controls="aboutContent" data-label-show-pt="Ver texto" data-label-hide-pt="Ocultar texto"
+                data-label-show-en="Show text" data-label-hide-en="Hide text">
+                <span class="about-mobile-toggle__label">Ver texto</span>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+
+            <div class="about-me-layout">
+                <div class="about-me-content" id="aboutContent">
+                    <div class="about-language-panel" id="aboutPanelPt" role="tabpanel" aria-labelledby="langPtBtn">
+                        <p class="about-me-text">
+                            Sou desenvolvedor full stack com foco em criar aplicacoes web claras, rapidas e bem
+                            estruturadas.
+                            Trabalho com JavaScript e Python para entregar solucoes completas, da interface ao backend,
+                            com
+                            atencao real a qualidade do codigo e experiencia do utilizador.
+                        </p>
+                        <ul class="about-me-points" aria-label="Pontos principais do perfil">
+                            <li>Implementacao de interfaces modernas, responsivas e orientadas a usabilidade.</li>
+                            <li>Desenvolvimento de logica de negocio e integracoes no backend.</li>
+                            <li>Boas praticas com HTML, CSS, Git, Docker e organizacao de projeto.</li>
+                            <li>Perfil colaborativo, com foco em evolucao continua e entrega de valor.</li>
+                        </ul>
+                        <p class="about-me-text">
+                            Procuro oportunidades para contribuir em projetos reais, assumir responsabilidades tecnicas
+                            e
+                            crescer com equipas que valorizam consistencia, comunicacao e impacto no produto final.
+                        </p>
+                    </div>
+
+                    <div class="about-language-panel is-hidden" id="aboutPanelEn" role="tabpanel"
+                        aria-labelledby="langEnBtn">
+                        <p class="about-me-text">
+                            I am a full stack developer focused on building clear, fast and well-structured web
+                            applications.
+                            I work with JavaScript and Python to deliver complete solutions, from interface to backend,
+                            with
+                            real attention to code quality and user experience.
+                        </p>
+                        <ul class="about-me-points" aria-label="Main profile highlights in English">
+                            <li>Implementation of modern, responsive and usability-oriented interfaces.</li>
+                            <li>Backend business logic development and API integrations.</li>
+                            <li>Best practices with HTML, CSS, Git, Docker and project organization.</li>
+                            <li>Collaborative profile, focused on continuous growth and value delivery.</li>
+                        </ul>
+                        <p class="about-me-text">
+                            I am looking for opportunities to contribute to real projects, take on technical
+                            responsibilities
+                            and grow with teams that value consistency, communication and product impact.
+                        </p>
+                    </div>
+                </div>
+
+                <aside class="about-me-portrait" aria-label="Foto de perfil em moldura">
+                    <div class="about-me-portrait-frame">
+                        <img src="ChatGPT Image 27_04_2026, 21_21_00.png" alt="Retrato de Paulo Lobito"
+                            class="about-me-portrait-image">
+                        <svg class="orbit-path-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"
+                            focusable="false">
+                            <path id="framePath"
+                                d="M 40,0 L 96,0 A 4,4 0 0 1 100,4 L 100,60 A 40,40 0 0 1 60,100 L 4,100 A 4,4 0 0 1 0,96 L 0,40 A 40,40 0 0 1 40,0 Z"
+                                fill="none" stroke="none" />
+                        </svg>
+                        <span class="orbit-icon" data-tech="html" aria-hidden="true"><i
+                                class="fa-brands fa-html5"></i></span>
+                        <span class="orbit-icon" data-tech="css" aria-hidden="true"><i
+                                class="fa-brands fa-css3-alt"></i></span>
+                        <span class="orbit-icon" data-tech="js" aria-hidden="true"><i
+                                class="fa-brands fa-js"></i></span>
+                        <span class="orbit-icon" data-tech="python" aria-hidden="true"><i
+                                class="fa-brands fa-python"></i></span>
+                        <span class="orbit-icon" data-tech="git" aria-hidden="true"><i
+                                class="fa-brands fa-git-alt"></i></span>
+                        <span class="orbit-icon" data-tech="docker" aria-hidden="true"><i
+                                class="fa-brands fa-docker"></i></span>
+                    </div>
+                    <button class="empresas-btn" id="empresasBtn" type="button" aria-label="Ir para a secção Empresas">
+                        <i class="fa-solid fa-building" aria-hidden="true"></i>
+                        <span>Empresas</span>
+                        <i class="fa-solid fa-arrow-down empresas-btn__arrow" aria-hidden="true"></i>
+                    </button>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Empresa -->
+    <div class="empresa-modal" id="empresaModal" aria-hidden="true">
+        <div class="empresa-modal__overlay" id="empresaModalOverlay"></div>
+        <article class="empresa-modal__card" role="dialog" aria-modal="true" aria-labelledby="empresaModalName">
+            <button class="empresa-modal__close" id="empresaModalClose" type="button" aria-label="Fechar">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <div class="empresa-modal__header">
+                <div class="empresa-modal__logo-wrap">
+                    <img id="empresaModalLogo" src="" alt="" class="empresa-modal__logo">
+                </div>
+                <div>
+                    <p class="empresa-modal__tipo" id="empresaModalTipo"></p>
+                    <h3 class="empresa-modal__name" id="empresaModalName"></h3>
+                    <p class="empresa-modal__periodo" id="empresaModalPeriodo"></p>
+                </div>
+            </div>
+            <p class="empresa-modal__desc" id="empresaModalDesc"></p>
+            <ul class="empresa-modal__tags" id="empresaModalTags"></ul>
+        </article>
+    </div>
+
+    <section id="empresas" class="empresas-section">
+        <div class="empresas-card" data-aos="fade-up">
+            <p class="empresas-kicker">Experiência Profissional</p>
+            <h2 class="empresas-title">Empresas</h2>
+
+            <div class="roadmap">
+
+                <div class="roadmap__item" data-aos="fade-right" data-aos-delay="0" data-nome="Nome da Empresa 1"
+                    data-tipo="Gerente de Turno" data-periodo="Jan 2023 – Jun 2023"
+                    data-desc="Supervisão das operações diárias, coordenação de equipa e garantia dos padrões de qualidade, higiene e atendimento ao cliente. Controlo de stock, gestão de horários e acompanhamento de indicadores de desempenho."
+                    data-tags="Stock,Caixa,Liderança,Gestão,Supervisão"
+                    data-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/McDonald%27s_Golden_Arches.svg/120px-McDonald%27s_Golden_Arches.svg.png">
+                    <div class="roadmap__info roadmap__info--top">
+                        <span class="roadmap__nome">Mcdonnalds</span>
+                        <span class="roadmap__periodo">Jul 2017 – Dec 2020</span>
+                    </div>
+                    <div class="roadmap__connector">
+                        <div class="roadmap__line"></div>
+                        <button class="roadmap__node" type="button" aria-label="Ver detalhes da Empresa 1">
+                            <img class="roadmap__logo"
+                                src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/McDonald%27s_Golden_Arches.svg/120px-McDonald%27s_Golden_Arches.svg.png"
+                                alt="Logo McDonald's"
+                                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <span class="roadmap__logo-fallback" aria-hidden="true"><i
+                                    class="fa-solid fa-building"></i></span>
+                        </button>
+                        <div class="roadmap__line"></div>
+                    </div>
+                    <div class="roadmap__info roadmap__info--bottom">
+                        <span class="roadmap__tipo">Gerente de Turno</span>
+                    </div>
+                </div>
+
+                <div class="roadmap__item" data-aos="fade-right" data-aos-delay="120" data-nome="Nome da Empresa 2"
+                    data-tipo="Colaborador" data-periodo="Jul 2023 – Dez 2023"
+                    data-desc="Atendimento ao cliente, preparação de alimentos e manutenção dos padrões de qualidade, higiene e segurança alimentar. Apoio nas operações diárias, assegurando um serviço eficiente e organizado."
+                    data-tags="Caixa,Copa,Cozinha,Qualidade,Serviço"
+                    data-logo="https://www.h3.com/wp-content/uploads/2025/02/H3_logo_base-azul-300x300.png">
+                    <div class="roadmap__info roadmap__info--top">
+                        <span class="roadmap__nome">H3</span>
+                        <span class="roadmap__periodo">Jun 2021 – Fev 2022</span>
+                    </div>
+                    <div class="roadmap__connector">
+                        <div class="roadmap__line"></div>
+                        <button class="roadmap__node" type="button" aria-label="Ver detalhes da Empresa 2">
+                            <img class="roadmap__logo"
+                                src="https://www.h3.com/wp-content/uploads/2025/02/H3_logo_base-azul-300x300.png"
+                                alt="Logo H3"
+                                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <span class="roadmap__logo-fallback" aria-hidden="true"><i
+                                    class="fa-solid fa-building"></i></span>
+                        </button>
+                        <div class="roadmap__line"></div>
+                    </div>
+                    <div class="roadmap__info roadmap__info--bottom">
+                        <span class="roadmap__tipo">Colaborador</span>
+                    </div>
+                </div>
+
+                <div class="roadmap__item" data-aos="fade-right" data-aos-delay="240" data-nome="Nome da Empresa 3"
+                    data-tipo="Colaborador" data-periodo="Jan 2024 – Presente"
+                    data-desc="Atendimento ao cliente, preparação de alimentos e manutenção dos padrões de qualidade, higiene e segurança alimentar. Apoio nas operações diárias, assegurando um serviço eficiente e organizado."
+                    data-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Burger_King_2020.svg/120px-Burger_King_2020.svg.png">
+                    <div class="roadmap__info roadmap__info--top">
+                        <span class="roadmap__nome">Burguer King</span>
+                        <span class="roadmap__periodo">Mar 2022 – Jul 2022</span>
+                    </div>
+                    <div class="roadmap__connector">
+                        <div class="roadmap__line"></div>
+                        <button class="roadmap__node" type="button" aria-label="Ver detalhes da Empresa 3">
+                            <img class="roadmap__logo"
+                                src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Burger_King_2020.svg/120px-Burger_King_2020.svg.png"
+                                alt="Logo Burger King"
+                                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <span class="roadmap__logo-fallback" aria-hidden="true"><i
+                                    class="fa-solid fa-building"></i></span>
+                        </button>
+                        <div class="roadmap__line"></div>
+                    </div>
+                    <div class="roadmap__info roadmap__info--bottom">
+                        <span class="roadmap__tipo">Colaborador</span>
+                    </div>
+                </div>
+
+                <div class="roadmap__item" data-aos="fade-right" data-aos-delay="360" data-nome="Nome da Empresa 4"
+                    data-tipo="Segurança" data-periodo="Fev 2022 – Dez 2022"
+                    data-desc="Responsável pela vigilância e controlo de acessos, garantindo a segurança de pessoas e bens. Prevenção de incidentes, gestão de situações de risco e cumprimento dos procedimentos de segurança. Colaboração com equipas de emergência e manutenção de registos detalhados das atividades diárias."
+                    data-tags="Vigilancia,Controlo,Segurança,Relatórios"
+                    data-logo="https://www.securitas.com/images/brand/securitas_ab_logo.svg">
+                    <div class="roadmap__info roadmap__info--top">
+                        <span class="roadmap__nome">Securitas</span>
+                        <span class="roadmap__periodo">Set 2022 – Jul 2023</span>
+                    </div>
+                    <div class="roadmap__connector">
+                        <div class="roadmap__line"></div>
+                        <button class="roadmap__node" type="button" aria-label="Ver detalhes da Empresa 4">
+                            <img class="roadmap__logo"
+                                src="https://www.securitas.com/images/brand/securitas_ab_logo.svg" alt="Logo Securitas"
+                                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <span class="roadmap__logo-fallback" aria-hidden="true"><i
+                                    class="fa-solid fa-building"></i></span>
+                        </button>
+                        <div class="roadmap__line"></div>
+                    </div>
+                    <div class="roadmap__info roadmap__info--bottom">
+                        <span class="roadmap__tipo">Segurança</span>
+                    </div>
+                </div>
+
+                <div class="roadmap__item" data-aos="fade-right" data-aos-delay="480" data-nome="BF Security"
+                    data-tipo="Segurança" data-periodo="SET 2023 – Jan 2024"
+                    data-desc="Responsável pela vigilância e controlo de acessos, garantindo a segurança de pessoas e bens. Prevenção de incidentes, gestão de situações de risco e cumprimento dos procedimentos de segurança. Colaboração com equipas de emergência e manutenção de registos detalhados das atividades diárias."
+                    data-tags="Vigilancia,Controlo,Segurança,Relatórios" data-logo="assets/bfsecurity.svg">
+                    <div class="roadmap__info roadmap__info--top">
+                        <span class="roadmap__nome">BF Security</span>
+                        <span class="roadmap__periodo">SET 2023 – Jan 2024</span>
+                    </div>
+                    <div class="roadmap__connector">
+                        <div class="roadmap__line"></div>
+                        <button class="roadmap__node" type="button" aria-label="Ver detalhes da Empresa 5">
+                            <img class="roadmap__logo" src="assets/bfsecurity.svg" alt="Logo BF Security"
+                                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <span class="roadmap__logo-fallback" aria-hidden="true"><i
+                                    class="fa-solid fa-shield-halved"></i></span>
+                        </button>
+                        <div class="roadmap__line"></div>
+                    </div>
+                    <div class="roadmap__info roadmap__info--bottom">
+                        <span class="roadmap__tipo">Segurança</span>
+                    </div>
+                </div>
+
+                <div class="roadmap__item" data-aos="fade-right" data-aos-delay="600" data-nome="Praxis Security"
+                    data-tipo="Segurança" data-periodo="Fev 2024 – Presente"
+                    data-desc="Responsável pela vigilância e controlo de acessos, garantindo a segurança de pessoas e bens. Prevenção de incidentes, gestão de situações de risco e cumprimento dos procedimentos de segurança. Colaboração com equipas de emergência e manutenção de registos detalhados das atividades diárias."
+                    data-tags="Vigilância,Controlo de Acessos,Segurança,Relatórios" data-logo="assets/praxis.svg">
+                    <div class="roadmap__info roadmap__info--top">
+                        <span class="roadmap__nome">Praxis Security</span>
+                        <span class="roadmap__periodo">Fev 2024 – SET 2025</span>
+                    </div>
+                    <div class="roadmap__connector">
+                        <div class="roadmap__line"></div>
+                        <button class="roadmap__node" type="button" aria-label="Ver detalhes da Empresa 6">
+                            <img class="roadmap__logo" src="assets/praxis.svg" alt="Logo Praxis Security"
+                                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <span class="roadmap__logo-fallback" aria-hidden="true"><i
+                                    class="fa-solid fa-shield-halved"></i></span>
+                        </button>
+                        <div class="roadmap__line"></div>
+                    </div>
+                    <div class="roadmap__info roadmap__info--bottom">
+                        <span class="roadmap__tipo">Segurança</span>
+                    </div>
+                </div>
+
+                <div class="roadmap__item" data-aos="fade-right" data-aos-delay="720" data-nome="2045 Security"
+                    data-tipo="Segurança" data-periodo="Jan 2025 – Presente"
+                    data-desc="Responsável pela vigilância e controlo de acessos, garantindo a segurança de pessoas e bens. Prevenção de incidentes, gestão de situações de risco e cumprimento dos procedimentos de segurança. Colaboração com equipas de emergência e manutenção de registos detalhados das atividades diárias."
+                    data-tags="Vigilância,Controlo de Acessos,Segurança,Relatórios" data-logo="assets/2045security.svg">
+                    <div class="roadmap__info roadmap__info--top">
+                        <span class="roadmap__nome">2045 Security</span>
+                        <span class="roadmap__periodo">Jan 2025 – Presente</span>
+                    </div>
+                    <div class="roadmap__connector">
+                        <div class="roadmap__line"></div>
+                        <button class="roadmap__node roadmap__node--active roadmap__node--no-clip" type="button"
+                            aria-label="Ver detalhes da Empresa 7">
+                            <img class="roadmap__logo" src="assets/2045security.svg" alt="Logo 2045 Security"
+                                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <span class="roadmap__logo-fallback" aria-hidden="true"><i
+                                    class="fa-solid fa-shield-halved"></i></span>
+                        </button>
+                        <div class="roadmap__line roadmap__line--dashed"></div>
+                    </div>
+                    <div class="roadmap__info roadmap__info--bottom">
+                        <span class="roadmap__tipo">Segurança</span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="empresas-projetos-nav">
+                <button class="empresas-btn projetos-btn" id="projetosBtn" type="button"
+                    aria-label="Ir para a secção Projetos">
+                    <i class="fa-solid fa-code" aria-hidden="true"></i>
+                    <span>Projetos</span>
+                    <i class="fa-solid fa-arrow-down empresas-btn__arrow" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos-section">
+        <div class="projetos-card" data-aos="fade-up">
+            <p class="projetos-kicker">Trabalho Pessoal & Open Source</p>
+            <h2 class="projetos-title">Projetos</h2>
+
+            <div class="projetos-grid">
+
+                <article class="projeto-card" data-aos="fade-up" data-aos-delay="0" data-image="assets/moneynest.jpg"
+                    data-desc="MoneyNest é um dashboard financeiro pessoal desenvolvido em HTML, CSS e JavaScript puro. Permite registar e categorizar receitas e despesas, acompanhar o saldo disponível e o Património em tempo real, definir metas mensais de receita com barra de progresso, visualizar gráficos de evolução mensal, gerir despesas com animais de estimação e receber notificações personalizadas. Inclui sistema de autenticação com login e registo, navegação por meses e armazenamento local com LocalStorage sem necessidade de backend.">
+                    <div class="projeto-card__header">
+                        <span class="projeto-card__icon"><i class="fa-solid fa-piggy-bank"></i></span>
+                        <h3 class="projeto-card__name">MoneyNest</h3>
+                    </div>
+                    <p class="projeto-card__desc">Dashboard financeiro pessoal — controlo de receitas, despesas, saldo,
+                        metas mensais e relatórios visuais.</p>
+                    <ul class="projeto-card__tags">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Chart.js</li>
+                        <li>LocalStorage</li>
+                    </ul>
+                    <div class="projeto-card__links">
+                        <a class="projeto-card__link" href="https://github.com/PauloLobito/frontend1-projecto"
+                            target="_blank" rel="noopener noreferrer" aria-label="Ver código no GitHub">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                        </a>
+                        <a class="projeto-card__link projeto-card__link--live"
+                            href="https://paulolobito.github.io/frontend1-projecto/pages/index.html" target="_blank"
+                            rel="noopener noreferrer" aria-label="Ver demo ao vivo">
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Demo
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-aos="fade-up" data-aos-delay="120" data-image="assets/taskify.jpg"
+                    data-desc="Taskify é uma aplicação de gestão de tarefas (To-Do List) desenvolvida em HTML, CSS e JavaScript puro. Permite adicionar novas tarefas, marcar como concluídas, filtrar por estado (Todas, Pendentes, Concluídas) e ver estatísticas em tempo real com contador de tarefas totais, concluídas e pendentes. Interface limpa e minimalista com armazenamento local via LocalStorage.">
+                    <div class="projeto-card__header">
+                        <span class="projeto-card__icon"><i class="fa-solid fa-list-check"></i></span>
+                        <h3 class="projeto-card__name">Taskify</h3>
+                    </div>
+                    <p class="projeto-card__desc">Aplicação de gestão de tarefas com filtros, estatísticas em tempo real
+                        e persistência local.</p>
+                    <ul class="projeto-card__tags">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>LocalStorage</li>
+                    </ul>
+                    <div class="projeto-card__links">
+                        <a class="projeto-card__link" href="https://github.com/PauloLobito/frontend1-exercicios"
+                            target="_blank" rel="noopener noreferrer" aria-label="Ver código no GitHub">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                        </a>
+                        <a class="projeto-card__link projeto-card__link--live"
+                            href="https://paulolobito.github.io/frontend1-exercicios/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Ver demo ao vivo">
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Demo
+                        </a>
+                    </div>
+                </article>
+
+                <article class="projeto-card" data-aos="fade-up" data-aos-delay="240" data-image=""
+                    data-desc="Descrição detalhada do Projeto 3. Explica o conceito, tecnologias usadas, desafios enfrentados e resultados alcançados.">
+                    <div class="projeto-card__header">
+                        <span class="projeto-card__icon"><i class="fa-solid fa-mobile-screen"></i></span>
+                        <h3 class="projeto-card__name">Nome do Projeto 3</h3>
+                    </div>
+                    <p class="projeto-card__desc">Breve descrição do projeto: o que faz, que problema resolve e o
+                        impacto que teve.</p>
+                    <ul class="projeto-card__tags">
+                        <li>React</li>
+                        <li>CSS</li>
+                        <li>Git</li>
+                    </ul>
+                    <div class="projeto-card__links">
+                        <a class="projeto-card__link" href="#" target="_blank" rel="noopener noreferrer"
+                            aria-label="Ver código no GitHub">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                        </a>
+                        <a class="projeto-card__link projeto-card__link--live" href="#" target="_blank"
+                            rel="noopener noreferrer" aria-label="Ver demo ao vivo">
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Demo
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Projeto -->
+    <div class="projeto-modal" id="projetoModal" aria-hidden="true">
+        <div class="projeto-modal__overlay" id="projetoModalOverlay"></div>
+        <article class="projeto-modal__card" role="dialog" aria-modal="true" aria-labelledby="projetoModalName">
+            <button class="projeto-modal__close" id="projetoModalClose" type="button" aria-label="Fechar">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <div class="projeto-modal__image-wrapper">
+                <img class="projeto-modal__image" id="projetoModalImage" src="" alt="Imagem do projeto">
+            </div>
+            <div class="projeto-modal__content">
+                <h3 class="projeto-modal__name" id="projetoModalName">Nome do Projeto</h3>
+                <p class="projeto-modal__desc" id="projetoModalDesc">Descrição do projeto</p>
+            </div>
+        </article>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Voltar ao início">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <!--GSAP-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

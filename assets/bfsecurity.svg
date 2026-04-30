@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Shield background -->
+  <path d="M100 10 L185 45 L185 115 Q185 165 100 195 Q15 165 15 115 L15 45 Z" fill="#1a1a1a" stroke="#C9A84C" stroke-width="4"/>
+  <!-- Inner shield border -->
+  <path d="M100 22 L173 52 L173 115 Q173 158 100 183 Q27 158 27 115 L27 52 Z" fill="none" stroke="#C9A84C" stroke-width="2"/>
+  <!-- Star -->
+  <text x="100" y="60" font-family="serif" font-size="22" fill="#C9A84C" text-anchor="middle">★</text>
+  <!-- BF letters -->
+  <text x="72" y="125" font-family="Georgia,serif" font-weight="900" font-size="62" fill="#C9A84C" text-anchor="middle">B</text>
+  <text x="130" y="125" font-family="Georgia,serif" font-weight="900" font-size="62" fill="#C9A84C" text-anchor="middle">F</text>
+  <!-- SECURITY text -->
+  <text x="100" y="148" font-family="Arial,sans-serif" font-weight="700" font-size="13" fill="white" text-anchor="middle" letter-spacing="2">SECURITY</text>
+  <!-- Keys -->
+  <text x="85" y="170" font-family="serif" font-size="16" fill="#C9A84C" text-anchor="middle">🗝</text>
+  <text x="115" y="170" font-family="serif" font-size="16" fill="#C9A84C" text-anchor="middle">🗝</text>
+</svg>

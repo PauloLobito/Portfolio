@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160" width="300" height="160">
+  <rect width="300" height="160" fill="white"/>
+  <!-- Número 2 -->
+  <text x="18" y="115" font-family="Georgia, serif" font-weight="900" font-size="105" fill="#CC1111" stroke="#000" stroke-width="5" paint-order="stroke">2</text>
+  <!-- Número 0 com círculo -->
+  <circle cx="120" cy="68" r="52" fill="white" stroke="#000" stroke-width="6"/>
+  <text x="96" y="108" font-family="Georgia, serif" font-weight="900" font-size="105" fill="white" stroke="#000" stroke-width="5" paint-order="stroke">0</text>
+  <!-- Número 4 -->
+  <text x="155" y="115" font-family="Georgia, serif" font-weight="900" font-size="105" fill="#CC1111" stroke="#000" stroke-width="5" paint-order="stroke">4</text>
+  <!-- Número 5 -->
+  <text x="224" y="115" font-family="Georgia, serif" font-weight="900" font-size="105" fill="#CC1111" stroke="#000" stroke-width="5" paint-order="stroke">5</text>
+  <!-- Subtítulo -->
+  <text x="150" y="142" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#111" text-anchor="middle">EMPRESA DE SEGURANÇA, S.A.</text>
+</svg>

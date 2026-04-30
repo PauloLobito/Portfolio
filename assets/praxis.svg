@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="white"/>
+  <!-- Red diagonal top-left to bottom-right -->
+  <line x1="45" y1="40" x2="155" y2="160" stroke="#C0272D" stroke-width="28" stroke-linecap="round"/>
+  <!-- Red diagonal top-right to center -->
+  <line x1="155" y1="40" x2="70" y2="135" stroke="#C0272D" stroke-width="28" stroke-linecap="round"/>
+  <!-- Green diagonal center-right to bottom-right -->
+  <line x1="95" y1="120" x2="155" y2="165" stroke="#1A7A3A" stroke-width="28" stroke-linecap="round"/>
+</svg>
